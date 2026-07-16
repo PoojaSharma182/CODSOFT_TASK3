@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Expense Tracker</h1>
+
+<div class="summary">
+
+<div class="card income">
+<h3>Income</h3>
+<p id="income">₹0</p>
+</div>
+
+<div class="card expense">
+<h3>Expense</h3>
+<p id="expense">₹0</p>
+</div>
+
+<div class="card balance">
+<h3>Balance</h3>
+<p id="balance">₹0</p>
+</div>
+
+</div>
+
+<form id="form">
+
+<input type="text" id="title" placeholder="Title" required>
+
+<input type="number" id="amount" placeholder="Amount" required>
+
+<select id="type">
+<option value="Income">Income</option>
+<option value="Expense">Expense</option>
+</select>
+
+<select id="category">
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Salary</option>
+<option>Other</option>
+</select>
+
+<input type="date" id="date">
+
+<button>Add Transaction</button>
+
+</form>
+<input type="text" id="search"placeholder="Search by Title">
+<select id="filter">
+<option value="All">All Categories</option>
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Salary</option>
+<option>Other</option>
+</select>
+
+<ul id="list"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
